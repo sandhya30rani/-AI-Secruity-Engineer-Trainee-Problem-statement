@@ -1,0 +1,15 @@
+﻿Fetched 8 students from http://127.0.0.1:50568/api/students
+
+  Aarav     86.33
+  Diya      91.67
+  Kabir     70.33
+  Meera     83.67
+  Rohan     60.33
+  Sara      90.33
+  Vikram    73.67
+  Zoya      84.33
+
+Class average : 80.08
+Subject avg   : {'English': 81.75, 'Math': 78.5, 'Science': 80}
+Top / bottom  : Diya / Rohan
+matplotlib is not installed - run `pip install matplotlib` to draw the chart.
