@@ -1,0 +1,19 @@
+﻿Title                                            Author                         Year
+------------------------------------------------------------------------------------
+Python Programming Crash Course                  Alex Jaxson                    2022
+Python Programming                               Reema Thareja                  2019
+Python Programming                               Sarah Stewart                  2019
+Fundamentals of Python Programming               Richard L. Halterman           2018
+Introduction to Python Programming               Gowrishankar S, Veena A        2018
+Python                                           Joshua Welsh                   2017
+Python Programming                               Naveen ,Kumar and Taneja Shee  2017
+Core Python Programming                          R. Nageswara Rao               2016
+Murach's Python Programming (2nd Edition)        Joel Murach, Michael Urban     2016
+Python Programming                               Adam Stewart                   2016
+Black Hat Python                                 Justin Seitz, Tim Arnold       2014
+Python programming in context                    Bradley N. Miller              2009
+Core Python programming                          Wesley Chun                    2006
+Python programming                               John M. Zelle                  2003
+Learning Python                                  Mark Lutz, David Ascher        1999
+
+15 books stored in library.db
