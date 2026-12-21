@@ -1,0 +1,10 @@
+name,email,age,city
+Ananya Rao,ananya.rao@example.com,28,Hyderabad
+Rahul Verma,rahul.verma@example.com,34,Bengaluru
+Priya Nair,PRIYA.NAIR@example.com,25,Kochi
+Arjun Mehta,arjun.mehta@example.com,41,Mumbai
+Sneha Iyer,sneha.iyer@example,30,Chennai
+,missing.name@example.com,22,Pune
+Karthik Reddy,karthik.reddy@example.com,,Hyderabad
+Rahul Verma (dup),rahul.verma@example.com,34,Bengaluru
+Fatima Sheikh,fatima.sheikh@example.com,29,Delhi
