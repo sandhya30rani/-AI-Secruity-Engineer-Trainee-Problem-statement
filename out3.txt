@@ -1,0 +1,11 @@
+﻿ ID  Name             Email                        Age  City
+  1  Ananya Rao       ananya.rao@example.com        28  Hyderabad
+  2  Rahul Verma      rahul.verma@example.com       34  Bengaluru
+  3  Priya Nair       priya.nair@example.com        25  Kochi
+  4  Arjun Mehta      arjun.mehta@example.com       41  Mumbai
+  5  Karthik Reddy    karthik.reddy@example.com         Hyderabad
+  7  Fatima Sheikh    fatima.sheikh@example.com     29  Delhi
+
+Rows read: 9 | inserted: 6 | duplicates skipped: 1 | rejected: 2
+  rejected -> line 6: invalid email 'sneha.iyer@example'
+  rejected -> line 7: name is empty
